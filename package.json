@@ -1,19 +1,23 @@
 {
-  "name": "minisocial",
+  "name": "minimart",
   "version": "1.0.0",
-  "description": "A simple, beginner-friendly mini social media website built with HTML, CSS, JavaScript, Express.js, and SQLite.",
+  "description": "MiniMart – Online Shopping Store, a simple beginner-friendly e-commerce web application built with HTML, CSS, Vanilla JavaScript, Node.js, Express.js, and SQLite.",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
-  "keywords": ["social-media", "express", "sqlite", "nodejs"],
+  "keywords": [
+    "ecommerce",
+    "nodejs",
+    "express",
+    "sqlite",
+    "beginner-friendly"
+  ],
   "author": "",
-  "license": "ISC",
-  "type": "commonjs",
+  "license": "MIT",
   "dependencies": {
-    "bcryptjs": "^3.0.3",
-    "express": "^5.3.0",
-    "express-session": "^1.19.0",
-    "sqlite3": "^6.0.1"
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "sqlite3": "^5.1.7"
   }
 }

@@ -1,5 +1,24 @@
+# Dependencies
 node_modules/
-*.db
+
+# Environment variables & secrets
 .env
+.env.*
+*.pem
+*.key
+
+# Local database & journal files (auto-created on startup)
+database.sqlite
+database.sqlite-journal
+*.sqlite3
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+*.tmp
+*.temp
+
+# OS & editor files
 .DS_Store
 Thumbs.db
+.vscode/

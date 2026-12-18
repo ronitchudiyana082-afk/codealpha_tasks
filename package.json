@@ -1,0 +1,23 @@
+{
+  "name": "minimart",
+  "version": "1.0.0",
+  "description": "MiniMart – Online Shopping Store, a simple beginner-friendly e-commerce web application built with HTML, CSS, Vanilla JavaScript, Node.js, Express.js, and SQLite.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "nodejs",
+    "express",
+    "sqlite",
+    "beginner-friendly"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "sqlite3": "^5.1.7"
+  }
+}
